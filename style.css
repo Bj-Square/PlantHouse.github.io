@@ -1,0 +1,777 @@
+*{
+    margin: 0; padding: 0;
+    border: none; outline: none;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    scroll-behavior: smooth;
+    font-family: calibri;
+    font-weight: 600;
+    transition: .2s linear;
+}
+
+:root{
+    --first-text-color: #12f7ff;
+    --second-text-color: #7cf03d;
+    --third-text-color: #e84393;
+    --forth-text-color: #0082e6;
+    --fifth-text-color: #1b1b1b;
+    --sixth-text-color: #004274;
+    --seventh-text-color: #250821;
+}
+
+html{
+    font-size: 62.5%;
+    scroll-padding-top: 6rem;
+    overflow-x: hidden;
+}
+
+body{
+    cursor: default;
+}
+
+/*----------------- HEADER SECTION ---------------------*/
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background: white;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 1000;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+}
+
+/*----------------- HEADER SECTION - MENU ---------------------*/
+
+header #toggle{
+    display: none;
+}
+
+header .bx-menu{
+    color: #e84393;
+    font-size: 4rem;
+    border-radius: 1.2rem;
+    border: .3rem solid #e84393;
+    cursor: pointer;
+    display: none;
+}
+
+header .bx-menu:hover{
+    background: #e84393;
+    color: white;
+}
+
+/*----------------- HEADER SECTION - LOGO ---------------------*/
+
+header .logo{
+    font-size: 4rem;
+    color: #004274;
+    font-weight: bolder;
+    display: flex;
+    cursor: default;
+    font-style: italic;
+}
+
+header .logo span{
+    color: #e84393;
+}
+
+/*----------------- HEADER SECTION - NAVBAR ---------------------*/
+
+header .navbar a{
+    font-size: 2rem;
+    padding: .5rem 1.5rem;
+    border-radius: .5rem;
+    color: #004274;
+}
+
+header .navbar a:hover{
+    color: #e84393;
+}
+
+header .navbar a.active,
+header .navbar a.active:hover{
+    color: white;
+    background: #e84393;
+}
+
+/*----------------- HEADER SECTION - ICONS ---------------------*/
+
+header .icons{
+    display: flex;
+}
+
+header .icons a{
+    font-size: 4rem;
+    color: red;
+    margin-left: 1rem;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .icons a span{
+    position: absolute;
+    color: #e84393;
+    display: none;
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: calibri;
+}
+
+header .icons a:hover span{
+    display: block;
+    bottom: 100%;
+}
+
+header .icons a img{
+    width: 4rem;
+}
+
+/*----------------- SECTION AND BUTTON AND HEADING ---------------------*/
+
+section{
+    padding: 2rem;
+}
+
+.btn{
+    display: inline-block;
+    margin-top: 1rem;
+    border-radius: 5rem;
+    color: #e84393;
+    border: .2rem solid #e84393;
+    padding: .9rem 3.5rem;
+    cursor: pointer;
+    font-size: 1.7rem;
+}
+
+.btn:hover{
+    background: #e84393;
+    color: white;
+}
+
+.heading{
+    text-align: center;
+    font-size: 4rem;
+    color: #333;
+    padding: 1rem;
+    margin: 2rem 0;
+    border-radius: 1rem;
+    background: rgba(255, 51, 153, .4);
+    cursor: default;
+}
+
+.heading span{
+    color: #e84393;
+}
+
+/*----------------- HOME SECTION ---------------------*/
+
+.home{
+    display: flex;
+    align-items: center;
+    min-height: 100vh;
+    background: url('./slider1.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+.home .content{
+    max-width: 80rem;
+    padding-left: 5%;
+}
+
+.home .content h3{
+    font-size: 10rem;
+    color: #7cf03d;
+    font-family: cambria;
+}
+
+.home .content span{
+    font-size: 5rem;
+    color: white;
+    padding: 1rem 0;
+    line-height: 1.5;
+    font-family: cambria;
+}
+
+.home .content p{
+    font-size: 2rem;
+    max-width: 60rem;
+    color: rgba(255, 255, 255, 0.5);
+    text-align: justify;
+    padding: 1rem 0;
+    line-height: 1.5;
+}
+
+.home .content .btn{
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/*----------------- ABOUT SECTION ---------------------*/
+
+.about .row{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+    padding: 2rem 0;
+    padding-bottom: 3rem;
+}
+
+.about .row .video-container{
+    flex: 1 1 40rem;
+    position: relative;
+}
+
+.about .row .video-container video{
+    width: 100%;
+    border: 1.5rem solid white;
+    border-radius: .5rem;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .1);
+    height: 100%;
+    object-fit: cover;
+}
+
+.about .row .video-container h3{
+    position: absolute;
+    top: 50%;
+    text-align: center;
+    text-transform: uppercase;
+    transform: translateY(-50%);
+    font-size: 3rem;
+    color: #333;
+    background: #fff;
+    width: 100%;
+    padding: 1rem 2rem;
+    mix-blend-mode: screen;
+}
+
+.about .row .content{
+    flex: 1 1 40rem;
+    color: black;
+}
+
+.about .row .content h3{
+    font-size: 3.5rem;
+    color: #333;
+}
+
+.about .row .content p{
+    font-size: 1.8rem;
+    color: #999;
+    padding: 0.5rem 0;
+    padding-top: 1rem;
+    line-height: 1.5;
+}
+
+/*----------------- ICONS SECTION ---------------------*/
+
+.icons-container{
+    background: #eee;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding-top: 12rem;
+    padding-bottom: 12rem;
+}
+
+.icons-container .icons{
+    background: #fff;
+    border: .1rem solid rgba(0, 0, 0, .1);
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    flex: 1 1 25rem;
+    cursor: default;
+}
+
+.icons-container .icons img{
+    height: 5rem;
+    margin-right: 2rem;
+}
+
+.icons-container .icons h3{
+    color: #e84393;
+    padding-bottom: .5rem;
+    font-size: 2rem;
+}
+
+.icons-container .icons span{
+    color: #004274;
+    font-size: 1.5rem;
+}
+
+/*----------------- PRODUCT SECTION ---------------------*/
+
+.products .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.products .box-container .box{
+    flex: 1 1 30rem;
+    box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .1);
+    border-radius: .5rem;
+    border: .3rem solid rgba(0, 0, 0, .1);
+    position: relative;
+    cursor: default;
+}
+
+.products .box-container .box:hover{
+    border-color: #e84393;
+}
+
+.products .box-container .box .discount{
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    padding: .7rem 1rem;
+    font-size: 2rem;
+    color: white;
+    background: #e84393;
+    z-index: 1;
+    border-radius: .5rem;
+}
+
+.products .box-container .box .image{
+    position: relative;
+    text-align: center;
+    padding-top: 2rem;
+    overflow: hidden;
+}
+
+.products .box-container .box .image img{
+    height: 25rem;
+    width: 20rem;
+}
+
+.products .box-container .box:hover .image img{
+    transform: scale(1.1);
+}
+
+.products .box-container .box .image .icons{
+    position: absolute;
+    bottom: -7rem;
+    left: 0;
+    right: 0;
+    display: flex;
+}
+
+.products .box-container .box:hover .image .icons{
+    bottom: 0;
+}
+
+.products .box-container .box .image .icons a{
+    height: 5rem;
+    line-height: 5rem;
+    font-size: 2rem;
+    width: 50%;
+    background: #e84393;
+    color: white;
+}
+
+.products .box-container .box .image .icons a:hover{
+    background: #0082e6;
+}
+
+.products .box-container .box .image .icons .cart-btn{
+    border-left: .1rem solid rgba(255, 255, 255, 0.5);
+    border-right: .1rem solid rgba(255, 255, 255, 0.5);
+    width: 100%;
+}
+
+.products .box-container .box .content{
+    padding: 1rem;
+    text-align: center;
+}
+
+.products .box-container .box .content h3{
+    font-size: 2.5rem;
+    color: #333;
+}
+
+.products .box-container .box .content .price{
+    font-size: 2rem;
+    color: #e84393;
+    font-weight: 600;
+    padding-top: .5rem;
+}
+
+.products .box-container .box .content .price span{
+    font-size: 1.5rem;
+    color: #999;
+    font-weight: 400;
+    text-decoration: line-through;
+}
+
+/*----------------- REVIEW SECTION ---------------------*/
+
+.review .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.review .box-container .box{
+    flex: 1 1 30rem;
+    box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .1);
+    border-radius: .5rem;
+    padding: 1rem;
+    position: relative;
+    border: .5rem solid rgba(0, 0, 0, .1);
+}
+
+.review .box-container .box:hover{
+    border-color: #e84393;
+}
+
+.review .box-container .box .stars i{
+    color: #e84393;
+    font-size: 2.5rem;
+}
+
+.review .box-container .box p{
+    color: #250821;
+    font-size: 1.5rem;
+    line-height: 1.5;
+    padding: 1rem 0;
+}
+
+.review .box-container .box .user{
+    display: flex;
+    align-items: center;
+    padding: .5rem 0;
+}
+
+.review .box-container .box .user img{
+    height: 10rem;
+    width: 10rem;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 1rem;
+}
+
+.review .box-container .box:hover .user img{
+    border-radius: 0px;
+}
+
+.review .box-container .box .user h3{
+    font-size: 3rem;
+    color: #004274;
+}
+
+.review .box-container .box .user span{
+    font-size: 1.5rem;
+    color: #1b1b1b;
+}
+
+/*----------------- CONTACT SECTION ---------------------*/
+
+.contact .row{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.contact .row form{
+    flex: 1 1 40rem;
+    padding: 4rem 3rem;
+    box-shadow: 0 .5rem 1.5rem rgba(0, 0, 0, .1);
+    border: .1rem solid rgba(0, 0, 0, .1);
+    background: white;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 1rem;
+}
+
+.contact .row form .box{
+    padding: 1rem;
+    width: 100%;
+    font-size: 1.7rem;
+    color: #333;
+    border: .2rem solid rgba(0, 0, 0, .1);
+    border-radius: .5rem;
+    margin: .7rem 0;
+}
+
+.contact .row form .box::placeholder{
+    color: #999;
+}
+
+.contact .row form .box:focus{
+    border-color: #e84393;
+}
+
+.contact .row form textarea{   
+    height: 35rem;
+    resize: none;
+}
+
+.contact .row form .btn{
+    background: white;
+}
+
+.contact .row form .btn:hover{
+    background: #e84393;
+}
+
+.contact .row .image{
+    flex: 1 1 40rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.contact .row .image .detail{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.contact .row .image .detail .info{
+    display: flex;
+    align-items: center;
+}
+
+.contact .row .image .detail .info i{
+    background: rgba(0, 0, 0, .1);
+    color: #004274;
+    font-size: 3rem;
+    padding: 1rem;
+}
+
+.contact .row .image .detail .info .name{
+    margin-left: 1rem;
+}
+
+.contact .row .image .detail .info .name h3{
+    font-size: 1.5rem;
+    font-weight: 600;
+    font-family: cambria;
+    margin-bottom: .2rem;
+    color: #004274;
+}
+
+.contact .row .image .detail .info .name p{
+    font-size: 1.5rem;
+    color: black;
+    text-decoration: overline;
+}
+
+.contact .row .image img{
+    width: 100%;
+}
+
+/*----------------- FOOTER SECTION ---------------------*/
+
+.footer{
+    box-shadow: 0 0 10px #333;
+}
+
+.footer .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.footer .box-container .box{
+    flex: 1 1 25rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.footer .box-container .box h3{
+    color: #004274;
+    font-size: 2.5rem;
+    padding: 1rem 0;
+}
+
+.footer .box-container .box a{
+    display: block;
+    color: #666;
+    font-size: 1.5rem;
+    padding: 1rem 0;
+}
+
+.footer .box-container .box a:hover{
+    color: #e84393;
+    text-decoration: underline;
+}
+
+.footer .bottom{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    margin-top: 1rem;
+    font-size: 2.5rem;
+}
+
+.footer .bottom .social{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    font-size: 2rem;
+    color: #004274;
+    cursor: pointer;
+}
+
+.footer .bottom .social i:hover{
+    color: var(--third-text-color);
+}
+
+.footer .bottom .credit{
+    color: #999;
+    font-size: 2rem;
+    display: flex;
+    align-items: center;
+    font-size: 1.5rem;
+}
+
+.footer .bottom .credit h3{
+    display: flex;
+    align-items: center;
+}
+
+.footer .bottom .credit img{
+    width: 10rem;
+    margin: 0 1rem;
+}
+
+
+/*----------------- MOBILE VIEW ---------------------*/
+
+@media (max-width:1000px) {
+    html{
+        font-size: 55%;
+    }
+    header .logo{
+        display: flex;
+        align-items: end;
+    }
+    .home .content{
+        padding-left: 2%;
+    }
+    .btn{
+        background: #e84393;
+        color: white;
+    }
+    .home{
+        background-position: 100%;
+    }
+    .home .content p{
+        color: white;
+    }
+    .contact .row form .btn{
+        background: #e84393;
+    }
+}
+
+@media (max-width:800px) {
+    header .bx-menu{
+        display: block;
+    }
+    header .navbar{
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #eee;
+        border-top: .1rem solid rgba(0, 0, 0, .1);
+        display: none;
+    }
+    header .navbar.active{
+        display: block;
+    }
+    header .navbar a{
+        background: #fff;
+        color: #004274;
+        padding: 1.5rem;
+        text-align: center;
+        margin: 1.5rem;
+        border: .1rem solid rgba(0, 0, 0, .1);
+        display: block;
+    }
+    .home .content h3{
+        font-size: 8rem;
+    }
+    .home .content span{
+        font-size: 3rem;
+    }
+    .home .content p{
+        font-size: 1.5rem;
+    }
+    .home .content a{
+        font-size: 1.5rem;
+    }
+    .footer .bottom{
+        flex-direction: column;
+    }
+    .footer .credit{
+        margin-top: 1.5rem;
+    }
+}
+
+@media (max-width:450px) {
+    html{
+        font-size: 50%;
+    }
+    header .bx-menu{
+        font-size: 3.5rem;
+    }
+    header .logo{
+        font-size: 3.5rem;
+    }
+    header .logo img{
+        width: 4rem;
+    }
+    header .icons a{
+        font-size: 3.5rem;
+    }
+    header .icons a img{
+        width: 3.5rem;
+    }
+    .home{
+        background-position: 70%;
+    }
+    .home .content p{
+        max-width: 45rem;
+    }
+    .heading{
+        font-size: 3rem;
+    }
+    .icons-container{
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+    }
+    .contact .row{
+        flex-direction: column-reverse;
+    }
+    .contact .row form{
+        padding: 1rem;
+    }
+    .contact .row form textarea{
+        height: 33rem;
+    }
+    .footer .box-container .box{
+        flex: 1 1 20rem;
+    }
+}
